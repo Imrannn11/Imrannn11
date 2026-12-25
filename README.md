@@ -11,9 +11,9 @@ Fourth-year **Mechanical Engineering** student at Toronto Metropolitan Universit
 
 | Project | What it does | Tools |
 |---|---|---|
-| [Joystick-Controlled Arduino Car](https://github.com/Imrannn11/joystick-controlled-car) | Drives by joystick and brakes by itself when a sensor sees an obstacle | Arduino, C/C++, ultrasonic sensor |
-| [Instrumented DC Motor Test Setup](https://github.com/Imrannn11/dc-motor-test-setup) | Logs a motor's vibration and temperature at different voltages | Arduino, ADXL345, thermistor |
+| [Joystick-Controlled Arduino Car](https://github.com/imran-wasil/joystick-controlled-car) | Drives by joystick and brakes by itself when a sensor sees an obstacle | Arduino, C/C++, ultrasonic sensor |
+| [Instrumented DC Motor Test Setup](https://github.com/imran-wasil/dc-motor-test-setup) | Logs a motor's vibration and temperature at different voltages | Arduino, ADXL345, thermistor |
 
-🌐 **Portfolio:** https://imrannn11.github.io
+🌐 **Portfolio:** https://imran-wasil.github.io
 
 📫 **Email:** wasil.imran05@gmail.com
