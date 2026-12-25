@@ -1,0 +1,19 @@
+## Hi, I'm Imran 👋
+
+Fourth-year **Mechanical Engineering** student at Toronto Metropolitan University. I like hands-on problem solving: designing parts, wiring circuits and finding out why something isn't working.
+
+- 🔧 Interested in mechanical design, manufacturing, energy, and gas and HVAC systems
+- 📜 TSSA G3 Gas Technician license (George Brown College) and CSWA certified in SolidWorks
+- 🚇 Summer 2026: Maintenance Operations Student at the TTC
+- 🎯 Looking for a summer 2027 internship in mechanical systems, gas and HVAC, energy or manufacturing
+
+### Projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Joystick-Controlled Arduino Car](https://github.com/Imrannn11/joystick-controlled-car) | Drives by joystick and brakes by itself when a sensor sees an obstacle | Arduino, C/C++, ultrasonic sensor |
+| [Instrumented DC Motor Test Setup](https://github.com/Imrannn11/dc-motor-test-setup) | Logs a motor's vibration and temperature at different voltages | Arduino, ADXL345, thermistor |
+
+🌐 **Portfolio:** https://imrannn11.github.io
+
+📫 **Email:** wasil.imran05@gmail.com
