@@ -1,4 +1,4 @@
-## Hi, I'm Imran 👋
+# Imran Wasil
 
 Fourth-year **Mechanical Engineering** student at Toronto Metropolitan University. I like hands-on problem solving: designing parts, wiring circuits and finding out why something isn't working.
 
